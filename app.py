@@ -152,12 +152,12 @@ if page == "📊 Overview":
                 f"{avis['sentiment_positif'].sum() / (avis['sentiment_positif'].sum() + avis['sentiment_negatif'].sum()) * 100:.1f}%"
             ]
         }
-        st.dataframe(pd.DataFrame(metrics_data), width='stretch')
+        st.dataframe(pd.DataFrame(metrics_data), use_container_width=True)
     
     with col2:
         st.subheader("🎯 Competition")
         competition = pd.read_csv("data/raw/concurrence.csv")
-        st.dataframe(competition[['cinema_nom', 'distance_km', 'nombre_salles']], width='stretch')
+        st.dataframe(competition[['cinema_nom', 'distance_km', 'nombre_salles']], use_container_width=True)
     
     st.markdown("---")
     
@@ -174,7 +174,7 @@ if page == "📊 Overview":
         ax.set_xlabel('Date', fontsize=11, fontweight='bold')
         ax.set_ylabel('Attendance', fontsize=11, fontweight='bold')
         ax.grid(True, alpha=0.3)
-        st.pyplot(fig, use_container_width='auto')
+        st.pyplot(fig, use_container_width=True)
     
     with col2:
         st.subheader("📊 Day Type Distribution")
@@ -185,7 +185,7 @@ if page == "📊 Overview":
                [type_jour_dist.get(0, 0), type_jour_dist.get(1, 0)],
                color=colors, edgecolor='black', linewidth=2)
         ax.set_ylabel('Count', fontsize=11, fontweight='bold')
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
 
 
 # ============================================================================
@@ -212,7 +212,7 @@ elif page == "📈 Exploration":
             ax.set_xticks(range(len(by_day)))
             ax.set_xticklabels(days, rotation=45)
             ax.set_ylabel('Average Attendance', fontsize=11, fontweight='bold')
-            st.pyplot(fig, width='stretch')
+            st.pyplot(fig, use_container_width=True)
         
         with col2:
             st.markdown("#### Statistics")
@@ -239,7 +239,7 @@ elif page == "📈 Exploration":
         ax.set_xlabel('Attendance', fontsize=11, fontweight='bold')
         ax.set_ylabel('Frequency', fontsize=11, fontweight='bold')
         ax.legend()
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     
     with tab2:
         st.subheader("Film Analysis")
@@ -255,16 +255,16 @@ elif page == "📈 Exploration":
             ax.barh(film_stats['titre'], film_stats['note_imdb'], 
                    color='#E74C3C', edgecolor='black', linewidth=1.5)
             ax.set_xlabel('IMDb Rating', fontsize=11, fontweight='bold')
-            st.pyplot(fig, width='stretch')
+            st.pyplot(fig, use_container_width=True)
         
         with col2:
             st.markdown("#### Film Details")
             st.dataframe(film_stats[['titre', 'genre', 'note_imdb', 'duree_minutes']], 
-                        width='stretch', hide_index=True)
+                        use_container_width=True, hide_index=True)
     
     with tab3:
         st.subheader("Descriptive Statistics")
-        st.dataframe(frequentation.describe().round(2), width='stretch')
+        st.dataframe(frequentation.describe().round(2), use_container_width=True)
 
 
 # ============================================================================
@@ -297,7 +297,7 @@ elif page == "💬 Avis Clients":
                         for x in film_rating.values]
         ax.barh(film_rating.index, film_rating.values, color=colors_rating, edgecolor='black')
         ax.set_xlabel('Average Rating', fontsize=11, fontweight='bold')
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     
     with col2:
         st.subheader("😊 Sentiment Distribution")
@@ -308,14 +308,14 @@ elif page == "💬 Avis Clients":
         fig, ax = plt.subplots(figsize=(10, 6))
         ax.pie(sentiment_data['Count'], labels=sentiment_data['Sentiment'], 
                autopct='%1.1f%%', colors=['#2ECC71', '#E74C3C'], startangle=90)
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     
     st.markdown("---")
     
     st.subheader("📋 Reviews Summary")
     avis_display = avis[['date', 'film', 'source', 'note_moyenne', 'commentaire_type']].copy()
     avis_display['date'] = pd.to_datetime(avis_display['date']).dt.strftime('%Y-%m-%d')
-    st.dataframe(avis_display, width='stretch', hide_index=True)
+    st.dataframe(avis_display, use_container_width=True, hide_index=True)
 
 
 # ============================================================================
@@ -352,7 +352,7 @@ elif page == "🤖 ML Models":
     col1, col2 = st.columns([1.5, 1])
     
     with col1:
-        st.dataframe(pd.DataFrame(comparison_data), width='stretch', hide_index=True)
+        st.dataframe(pd.DataFrame(comparison_data), use_container_width=True, hide_index=True)
     
     with col2:
         fig, ax = plt.subplots(figsize=(8, 5))
@@ -361,7 +361,7 @@ elif page == "🤖 ML Models":
                edgecolor='black', linewidth=2)
         ax.set_ylabel('R² Score', fontsize=11, fontweight='bold')
         ax.set_ylim([0, 1])
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     
     st.markdown("---")
     
@@ -379,7 +379,7 @@ elif page == "🤖 ML Models":
         ax.barh(importance['Feature'], importance['Importance'], color='#9B59B6', edgecolor='black', linewidth=1.5)
         ax.set_xlabel('Importance', fontsize=11, fontweight='bold')
         ax.invert_yaxis()
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     else:
         st.info("Feature importance not available for Linear Regression")
     
@@ -408,7 +408,7 @@ elif page == "🤖 ML Models":
                [y_test_sample.min(), y_test_sample.max()], 'r--', lw=2)
         ax.set_xlabel('Actual Attendance', fontsize=11, fontweight='bold')
         ax.set_ylabel('Predicted Attendance', fontsize=11, fontweight='bold')
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
     
     with col2:
         residuals = y_test_sample - y_pred
@@ -417,7 +417,7 @@ elif page == "🤖 ML Models":
         ax.axhline(y=0, color='r', linestyle='--', lw=2)
         ax.set_xlabel('Predicted Attendance', fontsize=11, fontweight='bold')
         ax.set_ylabel('Residuals', fontsize=11, fontweight='bold')
-        st.pyplot(fig, width='stretch')
+        st.pyplot(fig, use_container_width=True)
 
 
 # ============================================================================
