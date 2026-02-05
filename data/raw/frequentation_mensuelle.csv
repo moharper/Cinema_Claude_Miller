@@ -1,0 +1,43 @@
+date,jour_semaine,type_jour,affluence,film_principal,genre,note_imdb,temperature,vacances_scolaires
+2025-01-01,Mercredi,Jour_férié,145,Avatar 2,Science-Fiction,7.8,2,Oui
+2025-01-02,Jeudi,Normal,52,Avatar 2,Science-Fiction,7.8,3,Oui
+2025-01-03,Vendredi,Vendredi,98,Avatar 2,Science-Fiction,7.8,2,Oui
+2025-01-04,Samedi,Weekend,187,Avatar 2,Science-Fiction,7.8,1,Oui
+2025-01-05,Dimanche,Weekend,156,Avatar 2,Science-Fiction,7.8,2,Oui
+2025-01-06,Lundi,Normal,48,Oppenheimer,Historique,8.1,0,Non
+2025-01-07,Mardi,Normal,55,Oppenheimer,Historique,8.1,1,Non
+2025-01-08,Mercredi,Normal,61,Oppenheimer,Historique,8.1,2,Non
+2025-01-09,Jeudi,Normal,58,Oppenheimer,Historique,8.1,3,Non
+2025-01-10,Vendredi,Vendredi,95,Oppenheimer,Historique,8.1,2,Non
+2025-01-11,Samedi,Weekend,172,Oppenheimer,Historique,8.1,1,Non
+2025-01-12,Dimanche,Weekend,148,Oppenheimer,Historique,8.1,2,Non
+2025-01-13,Lundi,Normal,42,Killers of the Flower Moon,Dramatique,7.5,1,Non
+2025-01-14,Mardi,Normal,51,Killers of the Flower Moon,Dramatique,7.5,0,Non
+2025-01-15,Mercredi,Normal,58,Killers of the Flower Moon,Dramatique,7.5,2,Non
+2025-01-16,Jeudi,Normal,54,Killers of the Flower Moon,Dramatique,7.5,3,Non
+2025-01-17,Vendredi,Vendredi,87,Killers of the Flower Moon,Dramatique,7.5,2,Non
+2025-01-18,Samedi,Weekend,165,Killers of the Flower Moon,Dramatique,7.5,1,Non
+2025-01-19,Dimanche,Weekend,142,Killers of the Flower Moon,Dramatique,7.5,2,Non
+2025-01-20,Lundi,Normal,45,Barbie,Comédie,7.9,0,Non
+2025-01-21,Mardi,Normal,52,Barbie,Comédie,7.9,1,Non
+2025-01-22,Mercredi,Normal,59,Barbie,Comédie,7.9,2,Non
+2025-01-23,Jeudi,Normal,56,Barbie,Comédie,7.9,3,Non
+2025-01-24,Vendredi,Vendredi,92,Barbie,Comédie,7.9,2,Non
+2025-01-25,Samedi,Weekend,178,Barbie,Comédie,7.9,1,Non
+2025-01-26,Dimanche,Weekend,151,Barbie,Comédie,7.9,2,Non
+2025-02-01,Samedi,Weekend,182,Dune: Part Two,Science-Fiction,8.3,0,Non
+2025-02-02,Dimanche,Weekend,155,Dune: Part Two,Science-Fiction,8.3,1,Non
+2025-02-03,Lundi,Normal,48,Dune: Part Two,Science-Fiction,8.3,2,Non
+2025-02-04,Mardi,Normal,53,Dune: Part Two,Science-Fiction,8.3,3,Non
+2025-02-05,Mercredi,Normal,62,Dune: Part Two,Science-Fiction,8.3,1,Non
+2025-02-06,Jeudi,Normal,59,Dune: Part Two,Science-Fiction,8.3,0,Non
+2025-02-07,Vendredi,Vendredi,99,Dune: Part Two,Science-Fiction,8.3,2,Non
+2025-02-08,Samedi,Weekend,189,Dune: Part Two,Science-Fiction,8.3,3,Non
+2025-02-09,Dimanche,Weekend,162,Dune: Part Two,Science-Fiction,8.3,2,Non
+2025-02-10,Lundi,Normal,44,Spider-Man: Beyond,Action,8.4,1,Non
+2025-02-11,Mardi,Normal,50,Spider-Man: Beyond,Action,8.4,0,Non
+2025-02-12,Mercredi,Normal,56,Spider-Man: Beyond,Action,8.4,2,Non
+2025-02-13,Jeudi,Normal,54,Spider-Man: Beyond,Action,8.4,3,Non
+2025-02-14,Vendredi,Vendredi,105,Spider-Man: Beyond,Action,8.4,2,Non
+2025-02-15,Samedi,Weekend,195,Spider-Man: Beyond,Action,8.4,1,Non
+2025-02-16,Dimanche,Weekend,168,Spider-Man: Beyond,Action,8.4,2,Non

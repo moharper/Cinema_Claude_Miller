@@ -1,0 +1,6 @@
+cinema_nom,ville,code_postal,region,distance_km,nombre_salles,type_cinema,siege_nombre,programmation_type
+Cinéma Claude Miller,Bourganéuf,23600,Nouvelle-Aquitaine,0,1,Indépendant,150,Art et Essai
+Cinéma Stella,Limoges,87000,Nouvelle-Aquitaine,45,4,Commercial,650,Commercial
+Cinéma CGR,Limoges,87000,Nouvelle-Aquitaine,45,9,Multiplexe,1400,Commercial
+Cinéma Indigo,Guéret,23000,Nouvelle-Aquitaine,30,1,Indépendant,180,Mixte
+Cinéma Pathé,Saint-Étienne,42000,Auvergne-Rhône-Alpes,85,6,Multiplexe,1000,Commercial

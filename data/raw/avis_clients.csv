@@ -1,0 +1,8 @@
+date,source,film,note_moyenne,nombre_avis,sentiment_positif,sentiment_negatif,commentaire_type
+2025-01-05,Allociné,Avatar 2,4.2,23,18,5,Effets spectaculaires mais histoire simple
+2025-01-12,Allociné,Oppenheimer,4.4,19,17,2,Film dense mais captivant
+2025-01-19,Google,Killers of the Flower Moon,3.9,12,8,4,Peut être un peu long
+2025-01-26,Allociné,Barbie,4.1,31,28,3,Amusant et coloré
+2025-02-02,Google,Dune: Part Two,4.5,27,26,1,Spectaculaire et captivant
+2025-02-09,Allociné,Spider-Man: Beyond,4.3,34,32,2,Excellent film de super-héros
+2025-02-16,Google,Avatar 2 (rediffusion),4.2,15,14,1,Toujours impressionnant en salles
