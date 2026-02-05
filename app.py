@@ -465,8 +465,12 @@ elif page == "🔮 Prédictions":
         'is_francais': [is_francais]
     })
     
+    # Ensure scenario has only numeric columns in the same order as training data
+    scenario = scenario[X_features.columns]
+    scenario_numeric = scenario.select_dtypes(include=['number'])
+    
     # Normaliser et prédire
-    scenario_scaled = scaler.transform(scenario)
+    scenario_scaled = scaler.transform(scenario_numeric)
     best_model = trainer.get_best_model()
     prediction = best_model.predict(scenario_scaled)[0]
     
